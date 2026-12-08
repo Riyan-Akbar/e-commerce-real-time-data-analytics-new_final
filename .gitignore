@@ -76,7 +76,9 @@ logs/
 *.db
 
 # ------------------------------------------------------------
-# Docs folder – keep only Project_Innovation.md
+# Docs folder – keep tracked docs only
 # ------------------------------------------------------------
 /docs/*
 !docs/Project_Innovation.md
+!docs/streamlit_app_guide.md
+!docs/PulseStream_Presentation.pptx
